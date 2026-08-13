@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details | BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">📚 <span>Book</span>Nest</a>
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a><a href="books.html">Books</a>
+        <a href="wishlist.html">Wishlist <span class="badge" id="wishlistCount">0</span></a>
+        <a href="cart.html">Cart <span class="badge" id="cartCount">0</span></a>
+        <span id="authArea"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" id="productContainer"></div>
+  </main>
+
+  <footer class="footer"><div class="container footer-wrap"><p>© 2026 BookNest</p><p>Online Book Store</p></div></footer>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", renderProductDetails);
+  </script>
+</body>
+</html>

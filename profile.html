@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile - BookNest</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            📚 <span>BookNest</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Cart</a>
+            <a href="profile.html" class="active">Profile</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Profile Section -->
+
+    <main class="profile-page">
+
+        <div class="profile-card">
+
+            <div class="profile-image-container">
+
+                <img
+                    id="profileImage"
+                    src="https://images/profile.jpg"
+                    alt="Profile Photo"
+                >
+
+            </div>
+
+
+            <h1 id="profileName">
+                sivaramakrishna
+            </h1>
+
+            <p id="profileEmail">
+                sivaramakrishnayadav.tech@gmail.com
+            </p>
+
+
+            <div class="profile-details">
+
+                <div class="profile-detail">
+                    <strong>Full Name</strong>
+                    <span id="displayName">
+                        Your Name
+                    </span>
+                </div>
+
+
+                <div class="profile-detail">
+                    <strong>Email</strong>
+                    <span id="displayEmail">
+                        your@email.com
+                    </span>
+                </div>
+
+
+                <div class="profile-detail">
+                    <strong>Account</strong>
+                    <span>
+                        BookNest Customer
+                    </span>
+                </div>
+
+            </div>
+
+
+            <button
+                class="profile-button"
+                onclick="logoutUser()"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

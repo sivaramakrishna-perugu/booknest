@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">📚 <span>Book</span>Nest</a>
+      <nav><a href="books.html">Continue Shopping</a><a href="cart.html">Cart</a></nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-title"><p class="eyebrow">SECURE CHECKOUT</p><h1>Checkout</h1><p>Complete your delivery details and place your order.</p></div>
+
+      <div class="checkout-section">
+        <h2>Payment Method</h2>
+
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="UPI" checked>
+          <span>📱 UPI</span>
+        </label>
+
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="Card">
+          <span>💳 Credit / Debit Card</span>
+        </label>
+
+        <label class="payment-option">
+          <input type="radio" name="paymentMethod" value="COD">
+          <span>💵 Cash on Delivery</span>
+        </label>
+      </div>
+
+      <div id="upiDetails" class="payment-details">
+        <label>UPI ID</label>
+        <input type="text" id="upiId" placeholder="example@upi">
+      </div>
+
+      <div id="cardDetails" class="payment-details" style="display:none;">
+        <label>Card Number</label>
+        <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+        <div class="card-row">
+          <div>
+            <label>Expiry</label>
+            <input type="text" id="expiry" placeholder="MM/YY">
+          </div>
+          <div>
+            <label>CVV</label>
+            <input type="password" id="cvv" placeholder="123" maxlength="3">
+          </div>
+        </div>
+      </div>
+
+      <div id="checkoutContainer"></div>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-wrap"><p>© 2026 BookNest</p><p>Secure checkout demo.</p></div></footer>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", setupCheckout);
+  </script>
+</body>
+</html>

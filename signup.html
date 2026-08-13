@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <div id="toast"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">📚 <span>Book</span>Nest</a>
+      <nav><a href="books.html">Continue Shopping</a></nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="auth-icon">✨</div>
+      <p class="eyebrow">JOIN BOOKNEST</p>
+      <h1>Create Account</h1>
+      <p class="muted">Create an account to continue with checkout.</p>
+      <form id="signupForm">
+        <label>Full Name</label>
+        <input id="signupName" type="text" placeholder="Your name" required>
+        <label>Email</label>
+        <input id="signupEmail" type="email" placeholder="you@example.com" required>
+        <label>Password</label>
+        <input id="signupPassword" type="password" minlength="6" placeholder="At least 6 characters" required>
+        <label>Confirm Password</label>
+        <input id="signupConfirm" type="password" minlength="6" placeholder="Repeat password" required>
+        <p id="signupError" class="form-error"></p>
+        <button class="btn primary full" type="submit">Create Account</button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Sign In</a></p>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", setupSignup);
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest | Online Book Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">📚 <span>Book</span>Nest</a>
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <nav id="mainNav">
+        <a class="active" href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="wishlist.html">Wishlist <span class="badge" id="wishlistCount">0</span></a>
+        <a href="cart.html">Cart <span class="badge" id="cartCount">0</span></a>
+        <a href="profile.html">Profile</a>
+        <span id="authArea"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">WELCOME TO BOOKNEST</p>
+          <h1>Find your next<br><span>favorite book.</span></h1>
+          <p class="hero-text">Discover novels, textbooks, programming books, self-help titles and more—all in one place.</p>
+          <a class="btn primary" href="books.html">Shop Books →</a>
+        </div>
+        <div class="hero-card">
+          <div class="book-stack">📚</div>
+          <h3>Read. Learn. Grow.</h3>
+          <p>Books for every reader and every goal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">BROWSE</p>
+            <h2>Shop by Category</h2>
+          </div>
+          <a href="books.html" class="text-link">View all →</a>
+        </div>
+        <div class="category-grid">
+          <a href="books.html?category=Novel" class="category-card">📖<strong>Novels</strong><small>Stories & fiction</small></a>
+          <a href="books.html?category=Textbook" class="category-card">🎓<strong>Textbooks</strong><small>Study & education</small></a>
+          <a href="books.html?category=Programming" class="category-card">💻<strong>Programming</strong><small>Code & technology</small></a>
+          <a href="books.html?category=Self Help" class="category-card">🌱<strong>Self Help</strong><small>Personal growth</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FEATURED</p>
+            <h2>Popular Books</h2>
+          </div>
+          <a href="books.html" class="text-link">See all books →</a>
+        </div>
+        <div class="book-grid" id="featuredBooks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div><a class="logo" href="index.html">📚 <span>Book</span>Nest</a><p>Your friendly online book store.</p></div>
+      <p>© 2026 BookNest. Built for e-commerce learning.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      renderBooks(document.getElementById("featuredBooks"), books.slice(0, 4));
+    });
+  </script>
+</body>
+</html>

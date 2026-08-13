@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist | BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">📚 <span>Book</span>Nest</a>
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a><a href="books.html">Books</a>
+        <a class="active" href="wishlist.html">Wishlist <span class="badge" id="wishlistCount">0</span></a>
+        <a href="cart.html">Cart <span class="badge" id="cartCount">0</span></a>
+        <span id="authArea"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-title"><p class="eyebrow">SAVE FOR LATER</p><h1>My Wishlist ❤️</h1><p>Keep books you want to read later.</p></div>
+      <div class="book-grid" id="wishlistGrid"></div>
+      <div id="wishlistEmpty" class="empty-state hidden">
+        <div>♡</div><h2>Your wishlist is empty</h2><p>Save books here and come back later.</p>
+        <a class="btn primary" href="books.html">Browse Books</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-wrap"><p>© 2026 BookNest</p><p>Save your favorites.</p></div></footer>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", renderWishlist);
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | BookNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <div id="toast"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">📚 <span>Book</span>Nest</a>
+      <nav><a href="books.html">Continue Shopping</a></nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="auth-icon">🔐</div>
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1>Sign In</h1>
+      <p class="muted">Sign in to continue to checkout.</p>
+      <form id="loginForm">
+        <label>Email</label>
+        <input id="loginEmail" type="email" placeholder="you@example.com" required>
+        <label>Password</label>
+        <input id="loginPassword" type="password" placeholder="Enter password" required>
+        <p id="loginError" class="form-error"></p>
+        <button class="btn primary full" type="submit">Sign In</button>
+      </form>
+      <p class="auth-switch">Don't have an account? <a href="signup.html">Create one</a></p>
+      <div class="demo-note"><strong>Demo:</strong> Create an account from Sign Up, then use those details here.</div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", setupLogin);
+  </script>
+</body>
+</html>
